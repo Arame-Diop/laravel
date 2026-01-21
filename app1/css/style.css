@@ -1,0 +1,172 @@
+/* ===== Palette professionnelle ===== */
+:root {
+    --primary-color: #2C3E50;    /* bleu foncé */
+    --secondary-color: #2980B9;  /* bleu accent */
+    --bg-color: #F4F6F8;         /* fond clair */
+    --text-color: #333;
+    --card-color: #FFFFFF;
+}
+
+/* ===== Corps ===== */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    margin: 0;
+    padding: 0;
+}
+
+/* ===== Header ===== */
+header {
+    background-color: var(--primary-color);
+    color: white;
+    text-align: center;
+    padding: 25px;
+    font-size: 2rem;
+    font-weight: 600;
+    border-bottom: 4px solid var(--secondary-color);
+}
+
+/* ===== Boutons globaux ===== */
+button, .btn {
+    background-color: var(--secondary-color);
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 1rem;
+    margin: 5px;          /* espace entre boutons */
+    transition: all 0.3s ease;
+}
+
+button:hover, .btn:hover {
+    background-color: var(--primary-color);
+}
+
+/* ===== Cartes ===== */
+.card {
+    background-color: var(--card-color);
+    border-radius: 10px;
+    padding: 25px;
+    margin-bottom: 25px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+/* ===== Tableaux ===== */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 25px;
+    font-size: 1rem;
+    text-align: left;
+}
+
+table td .btn {
+    margin-right: 5px;  /* espace entre les boutons */
+    margin-bottom: 3px; /* espace vertical si besoin */
+}
+
+table th {
+    background-color: var(--primary-color);
+    color: white;
+    padding: 12px;
+}
+
+table td {
+    background-color: #ECF0F1;
+    padding: 12px;
+}
+
+table tr:hover td {
+    background-color: #D6EAF8;
+}
+
+/* ===== Liens ===== */
+a {
+    color: var(--secondary-color);
+    text-decoration: none;
+}
+
+a:hover {
+    color: var(--primary-color);
+    text-decoration: underline;
+}
+
+/* ===== Footer ===== */
+footer {
+    background-color: var(--primary-color);
+    color: white;
+    text-align: center;
+    padding: 20px;
+    border-top: 4px solid var(--secondary-color);
+    margin-top: 40px;
+}
+
+/* ===== Container simple ===== */
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 20px 0;
+}
+
+/* ===== Formulaires ===== */
+form {
+    background-color: var(--card-color);
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    margin-bottom: 25px;
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* Champs input, textarea, select */
+form input,
+form textarea,
+form select {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 1rem;
+    box-sizing: border-box;
+    transition: all 0.3s ease;
+}
+
+/* Focus sur les champs */
+form input:focus,
+form textarea:focus,
+form select:focus {
+    border-color: var(--secondary-color);
+    box-shadow: 0 0 5px rgba(41, 128, 185, 0.5);
+    outline: none;
+}
+
+/* Labels */
+form label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: 500;
+}
+
+/* Boutons dans les formulaires (reprise du style global) */
+form button,
+form .btn {
+    background-color: var(--secondary-color);
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 1rem;
+    transition: all 0.3s ease;
+}
+
+form button:hover,
+form .btn:hover {
+    background-color: var(--primary-color);
+}
